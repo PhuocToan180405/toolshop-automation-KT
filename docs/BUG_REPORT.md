@@ -8,7 +8,7 @@ Lần chạy: `BASE_URL=https://with-bugs.practicesoftwaretesting.com API_URL=ht
 | Mã lỗi | Chức năng | Tiêu đề | Mức độ | Test phát hiện |
 |---|---|---|---|---|
 | BUG-001 | Sản phẩm / Giỏ hàng | Thêm vào giỏ hàng hiện toast lỗi màu đỏ `"Oeps, something went wrong."` thay vì thông báo thành công | Cao | `tests/ui/test_smoke.py::test_product_add_quantity_three_updates_cart_badge` |
-| BUG-002 | Giỏ hàng | Thành tiền (`line-price`) trong giỏ hàng luôn hiển thị `$0.00` thay vì `unit_price * quantity` | Nghiêm trọng | `tests/ui/test_features_ui.py::test_cart_line_price_equals_unit_price_times_quantity` |
+| BUG-002 | Giỏ hàng | Thành tiền (`line-price`) trong giỏ hàng luôn hiển thị `$00.00` thay vì `unit_price * quantity` | Nghiêm trọng | `tests/ui/test_features_ui.py::test_cart_line_price_equals_unit_price_times_quantity` |
 | BUG-003 | Tìm kiếm sản phẩm | Tìm kiếm không có kết quả không hiển thị `"There are no products found."` (thiếu `data-test="no-results"`) | Trung bình | `tests/ui/test_features_ui.py::test_search_unknown_keyword_shows_no_results_message` |
 | BUG-004 | Kiểm tra dữ liệu đăng nhập | Bỏ trống form đăng nhập lại báo `"Invalid email or password"` thay vì báo thiếu từng trường | Trung bình | `tests/ui/test_features_ui.py::test_login_empty_form_shows_required_errors` |
 | BUG-005 | Giao diện trang chủ | Nút tìm kiếm bị viết sai chính tả thành `"Serch"` thay vì `"Search"` | Thấp | `tests/ui/test_smoke.py::test_search_keyword_shows_only_matching_products` |
@@ -30,7 +30,7 @@ Lần chạy: `BASE_URL=https://with-bugs.practicesoftwaretesting.com API_URL=ht
 - **Bằng chứng:** [docs/screenshots/BUG-001.png](screenshots/BUG-001.png), trace nằm trong artifact `report-buggy`
 - **Ghi chú:** Gây hiểu nhầm cho người dùng rằng thao tác thêm vào giỏ đã thất bại dù giỏ hàng vẫn cập nhật số lượng.
 
-## BUG-002 - Thành tiền (`line-price`) trong giỏ hàng luôn hiển thị `$0.00` thay vì `unit_price * quantity`
+## BUG-002 - Thành tiền (`line-price`) trong giỏ hàng luôn hiển thị `$00.00` thay vì `unit_price * quantity`
 
 - **Chức năng:** Giỏ hàng / Thanh toán
 - **Môi trường:** https://with-bugs.practicesoftwaretesting.com (xanh trên PROD)
@@ -40,7 +40,7 @@ Lần chạy: `BASE_URL=https://with-bugs.practicesoftwaretesting.com API_URL=ht
   3. Nhập số lượng `2` và nhấn **Add to cart**.
   4. Nhấn biểu tượng giỏ hàng trên thanh điều hướng để mở `/#/checkout`.
 - **Kết quả mong đợi:** Cột thành tiền (`data-test="line-price"`) hiển thị `$28.30` (`14.15 * 2`).
-- **Kết quả thực tế:** Cột thành tiền hiển thị `$0.00` (`[0.0] != [28.3 ± 2.8e-05]`).
+- **Kết quả thực tế:** Cột thành tiền hiển thị `$00.00` (`[0.0] != [28.3 ± 2.8e-05]`).
 - **Test phát hiện:** `tests/ui/test_features_ui.py::test_cart_line_price_equals_unit_price_times_quantity`
 - **Bằng chứng:** [docs/screenshots/BUG-002.png](screenshots/BUG-002.png), trace nằm trong artifact `report-buggy`
 - **Ghi chú:** Các test đỏ khác do cùng lỗi này gây ra:
