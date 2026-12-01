@@ -4,9 +4,9 @@
 
 | Thành viên | Công việc |
 |---|---|
-| Trương Phước Toàn | Thiết lập khung POM (`pages/`, `conftest.py`, `pytest.ini`), bộ Smoke UI (`tests/ui/test_smoke.py`), cấu hình CI/CD (`.github/workflows/ci.yml` — job `test` 3 trình duyệt và job `buggy`), tổng hợp `README.md`. |
-| Phạm Duy Kha | Bộ test UI chức năng (`tests/ui/test_features_ui.py`), test Network/Mock (`tests/ui/test_network.py`), quy trình Sử dụng AI (`tests/ui/test_contact_ai.py`), thu thập bằng chứng lỗi `BUG-001` – `BUG-003`. |
-| Trần Hữu Hoàng Châu | Bộ test API (`tests/api/test_products_api.py`, `test_carts_api.py`, `test_users_api.py`, `data/search_keywords.json`), test BDD (`tests/bdd/features/cart.feature`, `tests/bdd/test_cart_bdd.py`), kiểm chứng & hoàn thiện `docs/BUG_REPORT.md` (`BUG-004` – `BUG-006` và mục "Không tính"). |
+| Trương Phước Toàn | Viết bộ test UI chức năng (`tests/ui/test_features_ui.py`) và test Network/Mock (`tests/ui/test_network.py`); thực hiện phần Sử dụng AI (`tests/ui/test_contact_ai.py`); chạy kiểm thử BUGGY, thu thập ảnh bằng chứng và viết `BUG-001` – `BUG-003`. |
+| Phạm Duy Kha | Hoàn thiện Page Object (`pages/`) và bộ Smoke UI (`tests/ui/test_smoke.py`); cấu hình GitHub Actions CI (`.github/workflows/ci.yml` — job `test` 3 trình duyệt và job `buggy`); siết assertion trên BUGGY; tổng hợp `README.md`. |
+| Trần Hữu Hoàng Châu | Viết bộ test API (`tests/api/`, `data/search_keywords.json`) và test BDD (`tests/bdd/`); phân loại test đỏ trên BUGGY, viết `BUG-004` – `BUG-006` cùng mục "Không tính" trong `docs/BUG_REPORT.md`; review Pull Request. |
 
 ## Hướng dẫn cài đặt và chạy
 
