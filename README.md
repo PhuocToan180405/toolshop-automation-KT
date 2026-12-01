@@ -1,7 +1,5 @@
 # toolshop-automation-KT
 
-![CI](https://github.com/PhuocToan180405/toolshop-automation-KT/actions/workflows/ci.yml/badge.svg)
-
 ## Phân công công việc
 
 | Thành viên | Công việc |
@@ -96,11 +94,15 @@ BASE_URL=https://with-bugs.practicesoftwaretesting.com API_URL=https://api-with-
 | TC-27 | Giỏ hàng BDD (`1`) | Kịch bản Gherkin tính tiền giỏ hàng SL 1 | Tìm → mở sản phẩm → thêm SL `1` → vào giỏ | `Combination Pliers`, `1` | Thành tiền = đơn giá × `1`, tổng giỏ = thành tiền |
 | TC-28 | Giỏ hàng BDD (`3`) | Kịch bản Gherkin tính tiền giỏ hàng SL 3 | Tìm → mở sản phẩm → thêm SL `3` → vào giỏ | `Claw Hammer`, `3` | Thành tiền = đơn giá × `3`, tổng giỏ = thành tiền |
 
-## Kết quả CI
+## Kết quả CI và Trace Viewer
+
+![CI](https://github.com/PhuocToan180405/toolshop-automation-KT/actions/workflows/ci.yml/badge.svg)
+
+### Lượt CI xanh
 
 ![CI xanh](docs/screenshots/ci-green.png)
 
-## Trace Viewer
+### Trace Viewer
 
 ![Trace Viewer](docs/screenshots/trace-viewer.png)
 
